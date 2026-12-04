@@ -1,0 +1,5 @@
+
+# local voice keys, never commit
+assets/js/voice-config.js
+outreach-links.csv
+.DS_Store
