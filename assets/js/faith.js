@@ -725,7 +725,7 @@
               <h3 class="poster-title">${esc(forWhom || f.name)}</h3>
               <div class="poster-qr"><div data-qr="" data-size="150"></div></div>
               <p class="poster-scan">Scan to learn</p>
-              <p class="poster-by">Powered by <strong>Saylavy.com</strong></p>
+              <p class="poster-by"><strong>vocefede.com</strong></p>
             </div>
           </div>
         </div>
