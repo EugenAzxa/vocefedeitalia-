@@ -54,6 +54,23 @@ and every contact button and form on the site picks them up.
 `assets/js/vf-intro.js` plays `assets/video/intro.mp4` full screen on the home page once per session,
 then fades into the page. It can be skipped, and is not shown to visitors who prefer reduced motion.
 
+## The app
+
+VoceFede installs on phones and computers as an app (a Progressive Web App): an icon on the home screen,
+full screen, no App Store. It is the same website, so it is always up to date.
+
+- `app.html` - the App tab: what the app is, a slide presentation (also as PDF), and how to install it.
+  Linked as **App** in the menu of every page.
+- `manifest.webmanifest` - app name, icons, colours, shortcuts.
+- `sw.js` - service worker. Network first; pages already visited also open offline. Videos are not cached.
+- `assets/js/vf-app.js` - registers the service worker and powers the "Install the app" buttons.
+- `assets/app/` - page styles and script, app icons, phone screenshots (`shots/en-*.jpg`, `shots/it-*.jpg`)
+  and the presentation PDFs (`VoceFede-app-presentation-en.pdf` / `-it.pdf`).
+
+To refresh the screenshots or PDFs after the site changes, re-capture them at 390x844 and print `app.html`
+to a 1280x720 PDF (the page has a print layout with one slide per page).
+After changing `sw.js`, bump `CACHE` in it so installed apps drop the old cache.
+
 ## Run locally
 
 ```
@@ -90,7 +107,11 @@ assets/css/style.css     Design system + faith colour themes
 assets/js/faith-data.js  Content, guides, per-faith Q&A
 assets/js/faith-people.js People of each faith and their answers
 assets/js/faith.js       Renders a faith page + the ask/listen engine
-assets/js/vf-*.js        VoceFede: language layer, Italian dictionary, contacts, intro
+assets/js/vf-*.js        VoceFede: language layer, Italian dictionary, contacts, intro, app install
+app.html                 The App tab (presentation + install)
+manifest.webmanifest     Installable app manifest
+sw.js                    Service worker (offline for visited pages)
+assets/app/              App page assets, icons, screenshots, presentation PDFs
 i18n/it.json             Italian translations (source)
 tools/                   Helper scripts
 ```

@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "VoceFede",
+  "short_name": "VoceFede",
+  "description": "Faith, out loud. An interactive learning page for every faith community, in English and Italian.",
+  "start_url": "./?source=app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b0d",
+  "theme_color": "#0b0b0d",
+  "lang": "en",
+  "categories": ["education", "books", "lifestyle"],
+  "icons": [
+    { "src": "assets/app/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/app/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/app/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "assets/app/shots/en-home-top.jpg", "sizes": "600x1300", "type": "image/jpeg", "form_factor": "narrow", "label": "VoceFede home" },
+    { "src": "assets/app/shots/en-faith-top.jpg", "sizes": "600x1300", "type": "image/jpeg", "form_factor": "narrow", "label": "A faith page" },
+    { "src": "assets/app/shots/en-faith-ask.jpg", "sizes": "600x1300", "type": "image/jpeg", "form_factor": "narrow", "label": "Ask a question out loud" },
+    { "src": "assets/app/shots/en-faith-explore.jpg", "sizes": "600x1300", "type": "image/jpeg", "form_factor": "narrow", "label": "Listen and explore" }
+  ],
+  "shortcuts": [
+    { "name": "Catholic", "url": "catholic.html?source=app", "icons": [{ "src": "assets/app/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Orthodox", "url": "orthodox.html?source=app", "icons": [{ "src": "assets/app/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Muslim", "url": "muslim.html?source=app", "icons": [{ "src": "assets/app/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Protestant", "url": "protestant.html?source=app", "icons": [{ "src": "assets/app/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

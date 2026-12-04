@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="assets/js/vf-config.js"></script>
+  <script src="assets/js/vf-it-dict.js"></script>
+  <script src="assets/js/vf-lang.js"></script>
+  <script src="assets/js/vf-app.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The VoceFede app</title>
+  <meta name="description" content="VoceFede on your phone: every faith page, the guides, the games and the 3D walks, installed like an app. In English and Italian.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="apple-touch-icon" href="assets/app/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="VoceFede">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/app/app.css?v=1">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="VoceFede">
+        <svg class="mark" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+          <circle cx="16" cy="16" r="2.9"/><circle cx="27" cy="16" r="1.7"/><circle cx="23.8" cy="23.8" r="1.7"/><circle cx="16" cy="27" r="1.7"/><circle cx="8.2" cy="23.8" r="1.7"/><circle cx="5" cy="16" r="1.7"/><circle cx="8.2" cy="8.2" r="1.7"/><circle cx="16" cy="5" r="1.7"/><circle cx="23.8" cy="8.2" r="1.7"/>
+        </svg>
+        <span>VoceFede</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#faiths">The twelve faiths</a>
+        <a href="#presentation">Presentation</a>
+        <a href="#install" class="nav-cta">Install</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">The VoceFede app</p>
+        <h1>Faith, out loud. <em>Now in your pocket.</em></h1>
+        <p class="lead">VoceFede installs on any phone like an app: an icon on the home screen, full screen, no App Store. Every faith, every guide, the games and the 3D walks, in English and Italian.</p>
+        <div class="hero-actions">
+          <button class="btn btn-light js-install" type="button">Install the app</button>
+          <a class="btn btn-ghost" href="#presentation">Watch the presentation</a>
+        </div>
+        <p class="fine">No App Store. No sign-up. Always up to date.</p>
+        <p class="standalone-note">You are using the VoceFede app.</p>
+      </div>
+      <div class="hero-media">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="phone phone-lg"><img data-shot="home-top" alt="The VoceFede home screen on a phone" fetchpriority="high"></div>
+        <div class="app-icon-float" aria-hidden="true"><img src="assets/app/icons/icon-192.png" alt=""><span>VoceFede</span></div>
+      </div>
+    </section>
+
+    <!-- Presentation -->
+    <section class="section" id="presentation">
+      <div class="section-head">
+        <p class="eyebrow">Presentation</p>
+        <h2>The app, slide by slide</h2>
+        <p class="sub">Use the arrows, swipe, or open it full screen.</p>
+      </div>
+
+      <div class="deck" id="deck" tabindex="0" aria-roledescription="carousel" aria-label="The VoceFede app presentation">
+        <div class="deck-viewport">
+          <div class="deck-track">
+
+            <article class="slide slide-cover" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">VoceFede</p>
+                <h3 class="cover-title">Faith, out loud.</h3>
+                <p>An interactive learning page for every faith community, now as an app on your phone.</p>
+                <div class="cover-meta"><span>English</span><span>Italiano</span><span>12 faiths</span></div>
+              </div>
+              <div class="slide-media"><div class="phone"><img data-shot="home-top" alt="VoceFede home screen" loading="lazy"></div></div>
+            </article>
+
+            <article class="slide" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">01 · Every faith</p>
+                <h3>Twelve faiths, one welcome</h3>
+                <p>Protestant, Catholic, Orthodox, Muslim, Hindu, Sikh, Jewish, Buddhist, Bahá'í, Jain, Zoroastrian and Taoist. Each is honoured with the same care, none placed above another.</p>
+              </div>
+              <div class="slide-media"><div class="phone"><img data-shot="home-faiths" alt="Choose your path: the twelve faiths" loading="lazy"></div></div>
+            </article>
+
+            <article class="slide" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">02 · Your community</p>
+                <h3>A living page for every community</h3>
+                <p>Prayers, stories, language and the people of the faith, shaped together with your teachers and reviewed before anything goes live.</p>
+              </div>
+              <div class="slide-media fan">
+                <div class="phone phone-side left"><img data-shot="hindu-top" alt="The Hindu page" loading="lazy"></div>
+                <div class="phone phone-side right"><img data-shot="muslim-top" alt="The Muslim page" loading="lazy"></div>
+                <div class="phone"><img data-shot="faith-top" alt="The Catholic page" loading="lazy"></div>
+              </div>
+            </article>
+
+            <article class="slide" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">03 · Ask</p>
+                <h3>Ask a question out loud</h3>
+                <p>Children speak their question and hear a warm, reverent answer back. The answering voice is always a teacher or a guide, never God or a prophet.</p>
+              </div>
+              <div class="slide-media"><div class="phone"><img data-shot="faith-ask" alt="Talking with the guide" loading="lazy"></div></div>
+            </article>
+
+            <article class="slide" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">04 · Listen</p>
+                <h3>Listen and explore</h3>
+                <p>Every card is heard in a real voice: prayers, saints, festivals and sacred texts, ready whenever a child taps.</p>
+              </div>
+              <div class="slide-media"><div class="phone"><img data-shot="faith-explore" alt="Cards to listen to" loading="lazy"></div></div>
+            </article>
+
+            <article class="slide" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">05 · Pray</p>
+                <h3>Pray step by step</h3>
+                <p>Simple guides walk a child through a prayer, one gentle step at a time.</p>
+              </div>
+              <div class="slide-media"><div class="phone"><img data-shot="faith-pray" alt="How we pray, step by step" loading="lazy"></div></div>
+            </article>
+
+            <article class="slide" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">06 · Play</p>
+                <h3>Play and learn</h3>
+                <p>A little world to explore, where helping your neighbours and everyday kindness are the game.</p>
+              </div>
+              <div class="slide-media"><div class="phone"><img data-shot="home-game" alt="The learning game" loading="lazy"></div></div>
+            </article>
+
+            <article class="slide" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">07 · Visit</p>
+                <h3>Step inside a sacred place</h3>
+                <p>Walk through real holy places in 3D, at your own pace, from cathedrals to temples.</p>
+              </div>
+              <div class="slide-media"><div class="phone"><img data-shot="faith-visit" alt="A 3D walk inside a cathedral" loading="lazy"></div></div>
+            </article>
+
+            <article class="slide" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">08 · Trust</p>
+                <h3>Approved by your teachers</h3>
+                <ol class="steps">
+                  <li><b>We build your page</b><span>Real voices, stories, prayers and language, tailored to your tradition.</span></li>
+                  <li><b>Your teachers approve</b><span>Nothing goes live until your clergy or teachers approve every word.</span></li>
+                  <li><b>A QR code to share</b><span>One scan opens the page in the app or the browser.</span></li>
+                </ol>
+              </div>
+              <div class="slide-media"><div class="phone"><img data-shot="home-how" alt="How VoceFede works" loading="lazy"></div></div>
+            </article>
+
+            <article class="slide slide-install" aria-roledescription="slide">
+              <div class="slide-copy">
+                <p class="slide-kicker">09 · Install</p>
+                <h3>On your phone in seconds</h3>
+                <ul class="how">
+                  <li><b>iPhone</b><span>In Safari, tap Share, then Add to Home Screen.</span></li>
+                  <li><b>Android</b><span>In Chrome, tap Install app.</span></li>
+                  <li><b>Computer</b><span>In Chrome or Edge, click the install icon in the address bar.</span></li>
+                </ul>
+                <button class="btn btn-light js-install" type="button">Install the app</button>
+              </div>
+              <div class="slide-media">
+                <div class="big-icon"><img src="assets/app/icons/icon-512.png" alt="The VoceFede app icon" loading="lazy"><span>VoceFede</span></div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="deck-bar">
+          <button class="deck-btn deck-prev" type="button" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="deck-dots" role="tablist" aria-label="Slides"></div>
+          <span class="deck-count" data-vf-skip>1 / 10</span>
+          <button class="deck-btn deck-next" type="button" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+          <button class="deck-btn deck-full" type="button" aria-label="Full screen">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <p class="deck-download"><a class="js-pdf" href="assets/app/VoceFede-app-presentation-en.pdf" download>Download the presentation (PDF)</a></p>
+    </section>
+
+    <!-- Inside the app -->
+    <section class="section">
+      <div class="section-head">
+        <p class="eyebrow">Inside the app</p>
+        <h2>Everything the website does, one tap away</h2>
+      </div>
+      <div class="features">
+        <div class="feature"><h4>English and Italian</h4><p>Switch any time. The guides answer, speak and listen in your language.</p></div>
+        <div class="feature"><h4>Full screen</h4><p>Opens from its own icon, without the browser bar, like any other app.</p></div>
+        <div class="feature"><h4>Works offline</h4><p>Pages you have opened before still open without internet.</p></div>
+        <div class="feature"><h4>Always up to date</h4><p>New pages and stories arrive by themselves. Nothing to update.</p></div>
+        <div class="feature"><h4>No sign-up</h4><p>No account and no password. Open it and start listening.</p></div>
+        <div class="feature"><h4>Made with your teachers</h4><p>Every word is reviewed by the community's own teachers before it goes live.</p></div>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section class="section" id="install">
+      <div class="section-head">
+        <p class="eyebrow">Install</p>
+        <h2>Get VoceFede on your phone</h2>
+      </div>
+      <div class="install-grid">
+        <div class="install-card" data-platform="ios">
+          <h4>iPhone and iPad</h4>
+          <ol>
+            <li>Open vocefede.com in Safari.</li>
+            <li>Tap the Share button.</li>
+            <li>Choose Add to Home Screen, then Add.</li>
+          </ol>
+        </div>
+        <div class="install-card" data-platform="android">
+          <h4>Android</h4>
+          <ol>
+            <li>Open vocefede.com in Chrome.</li>
+            <li>Tap Install app, or open the ⋮ menu.</li>
+            <li>Choose Install app, then Install.</li>
+          </ol>
+        </div>
+        <div class="install-card" data-platform="desktop">
+          <h4>Computer</h4>
+          <ol>
+            <li>Open vocefede.com in Chrome or Edge.</li>
+            <li>Click the install icon in the address bar.</li>
+            <li>Or scan the code to open it on your phone.</li>
+          </ol>
+          <div class="qr-box"><div data-qr="app.html" data-size="132"></div></div>
+        </div>
+      </div>
+      <div class="install-action">
+        <button class="btn btn-light js-install" type="button">Install the app</button>
+        <p class="install-hint" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html">VoceFede</a>
+    <span>Faith, out loud.</span>
+    <span>Scan, listen, interact, learn.</span>
+  </footer>
+
+  <script src="assets/js/qrcode.min.js"></script>
+  <script src="assets/js/qr.js"></script>
+  <script src="assets/app/app.js?v=1"></script>
+</body>
+</html>

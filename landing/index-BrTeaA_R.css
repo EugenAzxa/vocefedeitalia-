@@ -10,4 +10,4 @@ h1.vf-hero{font-size:21vw}
   h1.vf-hero,h1.vf-hero[class]{font-size:calc(100cqw / 4.15)}
 }
 /* VoceFede: keep the language menu clear of the centred nav on mid-size screens */
-@media (min-width:768px) and (max-width:1199px){div.absolute.right-4.top-5.z-40{top:96px}}
+@media (min-width:768px) and (max-width:1339px){div.absolute.right-4.top-5.z-40{top:96px}}
