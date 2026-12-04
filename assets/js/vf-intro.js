@@ -2,18 +2,24 @@
    VoceFede - intro video on the home page
 
    A short silent clip plays full screen while the page loads,
-   with the VoceFede wordmark over it. It shows once per browser
-   session, can be skipped, never blocks for more than a few
-   seconds, and is left out for visitors who prefer reduced motion.
+   with the VoceFede wordmark over it. It shows whenever a visitor
+   opens the home page from outside the site (or reloads it), but not
+   when they come back to it from another VoceFede page. It can be
+   skipped, gives up if the video cannot start within a few seconds,
+   and is left out for visitors who prefer reduced motion.
    ========================================================= */
 (function () {
   "use strict";
   var SRC = "assets/video/intro.mp4";
   var POSTER = "assets/video/intro-poster.jpg";
-  var MAX_MS = 10500;
+  var START_MS = 6000;   // give up if the video has not started by then
+  var PLAY_MS = 9500;    // hard stop once it is playing (clip is 8 s)
 
   try {
-    if (sessionStorage.getItem("vf_intro_seen")) return;
+    var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+    var reload = nav && nav.type === "reload";
+    var internal = document.referrer && document.referrer.indexOf(location.origin + "/") === 0;
+    if (internal && !reload && sessionStorage.getItem("vf_intro_seen")) return;
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   } catch (e) {}
 
@@ -56,15 +62,19 @@
       document.documentElement.style.overflow = "";
       setTimeout(function () { if (box.parentNode) box.parentNode.removeChild(box); }, 1000);
     }
-    v.addEventListener("playing", function () { v.classList.add("on"); });
+    var started = false;
+    v.addEventListener("playing", function () {
+      v.classList.add("on");
+      if (!started) { started = true; setTimeout(close, PLAY_MS); }
+    });
     v.addEventListener("ended", close);
     v.addEventListener("error", close);
     box.querySelector(".vf-skip").addEventListener("click", close);
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
     requestAnimationFrame(function () { box.classList.add("ready"); });
     var p = v.play && v.play();
-    if (p && p.catch) p.catch(function () { v.classList.add("on"); });
-    setTimeout(close, MAX_MS);
+    if (p && p.catch) p.catch(function () { v.classList.add("on"); setTimeout(close, 2500); });
+    setTimeout(function () { if (!started) close(); }, START_MS);
   }
 
   if (document.body) start();
